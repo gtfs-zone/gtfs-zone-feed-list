@@ -10,7 +10,6 @@ files published at <https://data.gtfs.zone/>, updated automatically.
   browser's root store, which lists certificate authorities without being
   one. No feed is curated, added or ranked here: every GTFS and GTFS Realtime
   entry with a URL in each catalog is included as that catalog publishes it.
-  The one exception is `gtfszone`, the few feeds rt.gtfs.zone serves itself.
 - **An unopinionated superset.** Entries that describe the same feed are
   joined into one, by fixed rules only (a shared URL, identical schedule data,
   a catalog's own link between a realtime feed and its schedule; the full list
@@ -32,7 +31,7 @@ files published at <https://data.gtfs.zone/>, updated automatically.
 | [Transitland Atlas](https://github.com/transitland/transitland-atlas) | CC-BY-4.0 |
 | [Mobility Database](https://mobilitydatabase.org) | CC0-1.0 |
 | [National Transit Database (FTA)](https://data.transportation.gov/d/2u7n-ub22) | Public Domain U.S. Government |
-| rt.gtfs.zone (its own feeds) | |
+| [Transitous](https://github.com/public-transport/transitous) | CC0-1.0 |
 
 Know another catalog of GTFS feeds that should be included? Open an issue,
 here or in
