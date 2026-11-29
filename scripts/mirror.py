@@ -32,7 +32,7 @@ CATALOG_NAMES = {
     "transitland": "Transitland Atlas",
     "mobilitydatabase": "Mobility Database",
     "ntd": "National Transit Database (FTA)",
-    "gtfszone": "rt.gtfs.zone (its own feeds)",
+    "transitous": "Transitous",
 }
 STATE_ORDER = ["up", "partial", "down", "unknown"]
 
