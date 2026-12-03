@@ -42,33 +42,33 @@ here or in
 Rendered from `data/` by the mirror on every update.
 
 <!-- stats:start -->
-From catalog run `b53630f0-3370-4521-badd-28ae0e6929b8`, published 2026-12-02 14:59 UTC.
+From catalog run `419d2fa5-f008-4ad3-b2a9-a741ab14147a`, published 2026-12-03 12:35 UTC.
 
 | | |
 |---|---:|
-| Catalog entries (one per listed URL) | 16,759 |
-| Feeds, after joining entries for the same feed | 8,144 |
-| Feeds with realtime | 2,097 |
+| Catalog entries (one per listed URL) | 16,782 |
+| Feeds, after joining entries for the same feed | 8,161 |
+| Feeds with realtime | 2,107 |
 | Countries | 102 |
 
 | Catalog | Entries |
 |---|---:|
-| Mobility Database | 6,738 |
-| Transitland Atlas | 4,848 |
+| Mobility Database | 6,758 |
+| Transitland Atlas | 4,851 |
 | Transitous | 3,920 |
 | National Transit Database (FTA) | 1,253 |
 
 | Feed state | Feeds |
 |---|---:|
-| up | 5,867 |
-| partial | 63 |
-| down | 1,745 |
-| unknown | 469 |
+| up | 5,877 |
+| partial | 65 |
+| down | 1,744 |
+| unknown | 475 |
 
 | Schedule download | Feeds |
 |---|---:|
-| ok | 5,046 |
-| not_zip | 145 |
+| ok | 5,057 |
+| not_zip | 142 |
 | missing_files | 26 |
 | http_error | 18 |
 | parse_error | 10 |
@@ -81,46 +81,46 @@ Feeds with a schedule, by catalog, and how many no other catalog lists.
 
 | Catalog | Feeds | Only in this catalog |
 |---|---:|---:|
-| Mobility Database | 4,640 | 1,887 (41%) |
-| Transitland Atlas | 3,855 | 1,145 (30%) |
-| Transitous | 2,547 | 453 (18%) |
-| National Transit Database (FTA) | 1,197 | 163 (14%) |
+| Mobility Database | 4,653 | 1,891 (41%) |
+| Transitland Atlas | 3,857 | 1,139 (30%) |
+| Transitous | 2,548 | 454 (18%) |
+| National Transit Database (FTA) | 1,197 | 162 (14%) |
 
 | Listed by | Feeds |
 |---|---:|
-| Mobility Database | 1,887 |
-| Mobility Database + Transitland Atlas + Transitous | 1,207 |
-| Transitland Atlas | 1,145 |
+| Mobility Database | 1,891 |
+| Mobility Database + Transitland Atlas + Transitous | 1,208 |
+| Transitland Atlas | 1,139 |
 | Mobility Database + Transitous | 496 |
-| Transitous | 453 |
-| Mobility Database + Transitland Atlas | 420 |
+| Transitous | 454 |
+| Mobility Database + Transitland Atlas | 427 |
 | National Transit Database (FTA) + Transitland Atlas | 373 |
-| Mobility Database + National Transit Database (FTA) + Transitland Atlas | 319 |
-| Mobility Database + National Transit Database (FTA) + Transitland Atlas + Transitous | 258 |
-| National Transit Database (FTA) | 163 |
+| Mobility Database + National Transit Database (FTA) + Transitland Atlas | 320 |
+| Mobility Database + National Transit Database (FTA) + Transitland Atlas + Transitous | 257 |
+| National Transit Database (FTA) | 162 |
 | Transitland Atlas + Transitous | 102 |
-| Mobility Database + National Transit Database (FTA) | 53 |
+| Mobility Database + National Transit Database (FTA) | 54 |
 | National Transit Database (FTA) + Transitland Atlas + Transitous | 31 |
 
 | Pair | Feeds in both | Schedule URLs in both | Identical zips in both |
 |---|---:|---:|---:|
-| Mobility Database + Transitland Atlas | 2,204 | 1,407 | 2,114 |
+| Mobility Database + Transitland Atlas | 2,212 | 1,410 | 2,123 |
 | Mobility Database + Transitous | 1,961 | 545 | 639 |
 | Transitland Atlas + Transitous | 1,598 | 286 | 432 |
-| National Transit Database (FTA) + Transitland Atlas | 981 | 907 | 952 |
-| Mobility Database + National Transit Database (FTA) | 630 | 560 | 597 |
-| National Transit Database (FTA) + Transitous | 289 | 3 | 3 |
+| National Transit Database (FTA) + Transitland Atlas | 981 | 907 | 953 |
+| Mobility Database + National Transit Database (FTA) | 631 | 560 | 600 |
+| National Transit Database (FTA) + Transitous | 288 | 3 | 3 |
 
 ### Duplication
 
-3,477 of 8,144 feeds join more than one catalog entry. Entries are joined when they share:
+3,488 of 8,161 feeds join more than one catalog entry. Entries are joined when they share:
 
 | Evidence | Feeds |
 |---|---:|
-| cleanedHash | 2,876 |
+| cleanedHash | 2,887 |
 | reference | 1,382 |
-| sha256 | 2,900 |
-| url | 2,561 |
+| sha256 | 2,912 |
+| url | 2,566 |
 <!-- stats:end -->
 
 ## When and how it is updated
