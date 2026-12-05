@@ -41,7 +41,6 @@ REASONS = {
     "noId": "no id",
     "noName": "no name",
     "noUrl": "no URL",
-    "noCurrentUrl": "only historic URLs",
     "noReferenceId": "no reference id",
     "repeated": "repeated",
     "unreadable": "unreadable",
