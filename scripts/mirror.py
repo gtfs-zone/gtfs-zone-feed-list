@@ -35,6 +35,18 @@ CATALOG_NAMES = {
     "transitous": "Transitous",
 }
 STATE_ORDER = ["up", "partial", "down", "unknown"]
+SPECS = {"gbfs": "GBFS", "siri": "SIRI", "siri-json": "SIRI JSON", "netex": "NeTEx"}
+# source-stats.json exclusion reasons; `spec:<spec>` is rendered from the spec.
+REASONS = {
+    "noId": "no id",
+    "noName": "no name",
+    "noUrl": "no URL",
+    "noCurrentUrl": "only historic URLs",
+    "noReferenceId": "no reference id",
+    "repeated": "repeated",
+    "unreadable": "unreadable",
+    "danglingReference": "names a feed no catalog lists",
+}
 
 
 def fetch(name: str) -> bytes:
@@ -127,10 +139,48 @@ def render_summary(summary: dict) -> list[str]:
     return lines
 
 
+def reason(key: str) -> str:
+    if key.startswith("spec:"):
+        spec = key.removeprefix("spec:")
+        return f"{SPECS.get(spec, spec)} (not GTFS)"
+    return REASONS.get(key, key)
+
+
+def render_accounting(catalogs: dict) -> list[str]:
+    """Entries read per catalog, kept or excluded with a reason; empty for a
+    source-stats.json without the counts."""
+    counted = {c: s for c, s in catalogs.items() if "read" in s}
+    if not counted:
+        return []
+    return [
+        "",
+        "### Every entry accounted for",
+        "",
+        "Entries each catalog lists, how many are published, and why the"
+        " others are not.",
+        "",
+        "| Catalog | Listed | Kept | Excluded |",
+        "|---|---:|---:|---|",
+        *(
+            f"| {name(c)} | {n(s['read'])} | {n(s['kept'])} | "
+            + (
+                ", ".join(
+                    f"{reason(k)} {n(v)}"
+                    for k, v in sorted(s["excluded"].items(), key=lambda kv: -kv[1])
+                )
+                or "-"
+            )
+            + " |"
+            for c, s in sorted(counted.items(), key=lambda kv: -kv[1]["read"])
+        ),
+    ]
+
+
 def render_source_stats(stats: dict) -> list[str]:
     catalogs = stats["catalogs"]
     dup = stats["duplication"]
     lines = [
+        *render_accounting(catalogs),
         "",
         "### Overlap between catalogs",
         "",
