@@ -42,12 +42,12 @@ here or in
 Rendered from `data/` by the mirror on every update.
 
 <!-- stats:start -->
-From catalog run `1fd80131-992b-43a9-9beb-fbc48d2df7e1`, published 2026-12-05 12:35 UTC.
+From catalog run `8b63e6fb-152d-451a-bab1-163bd0027dae`, published 2026-12-06 12:30 UTC.
 
 | | |
 |---|---:|
 | Catalog entries (one per listed URL) | 16,829 |
-| Feeds, after joining entries for the same feed | 8,162 |
+| Feeds, after joining entries for the same feed | 8,159 |
 | Feeds with realtime | 2,110 |
 | Countries | 102 |
 
@@ -60,16 +60,16 @@ From catalog run `1fd80131-992b-43a9-9beb-fbc48d2df7e1`, published 2026-12-05 12
 
 | Feed state | Feeds |
 |---|---:|
-| up | 5,866 |
-| partial | 69 |
-| down | 1,752 |
+| up | 5,863 |
+| partial | 68 |
+| down | 1,753 |
 | unknown | 475 |
 
 | Schedule download | Feeds |
 |---|---:|
 | ok | 5,051 |
-| not_zip | 145 |
-| missing_files | 27 |
+| not_zip | 143 |
+| missing_files | 26 |
 | http_error | 18 |
 | parse_error | 10 |
 | timeout | 4 |
@@ -81,16 +81,16 @@ Feeds with a schedule, by catalog, and how many no other catalog lists.
 
 | Catalog | Feeds | Only in this catalog |
 |---|---:|---:|
-| Mobility Database | 4,653 | 1,892 (41%) |
-| Transitland Atlas | 3,856 | 1,137 (29%) |
+| Mobility Database | 4,652 | 1,890 (41%) |
+| Transitland Atlas | 3,855 | 1,136 (29%) |
 | Transitous | 2,549 | 455 (18%) |
 | National Transit Database (FTA) | 1,197 | 161 (13%) |
 
 | Listed by | Feeds |
 |---|---:|
-| Mobility Database | 1,892 |
-| Mobility Database + Transitland Atlas + Transitous | 1,209 |
-| Transitland Atlas | 1,137 |
+| Mobility Database | 1,890 |
+| Mobility Database + Transitland Atlas + Transitous | 1,210 |
+| Transitland Atlas | 1,136 |
 | Mobility Database + Transitous | 494 |
 | Transitous | 455 |
 | Mobility Database + Transitland Atlas | 426 |
@@ -98,14 +98,14 @@ Feeds with a schedule, by catalog, and how many no other catalog lists.
 | Mobility Database + National Transit Database (FTA) + Transitland Atlas | 320 |
 | Mobility Database + National Transit Database (FTA) + Transitland Atlas + Transitous | 258 |
 | National Transit Database (FTA) | 161 |
-| Transitland Atlas + Transitous | 102 |
+| Transitland Atlas + Transitous | 101 |
 | Mobility Database + National Transit Database (FTA) | 54 |
 | National Transit Database (FTA) + Transitland Atlas + Transitous | 31 |
 
 | Pair | Feeds in both | Schedule URLs in both | Identical zips in both |
 |---|---:|---:|---:|
-| Mobility Database + Transitland Atlas | 2,213 | 1,410 | 2,119 |
-| Mobility Database + Transitous | 1,961 | 545 | 639 |
+| Mobility Database + Transitland Atlas | 2,214 | 1,410 | 2,122 |
+| Mobility Database + Transitous | 1,962 | 545 | 639 |
 | Transitland Atlas + Transitous | 1,600 | 286 | 433 |
 | National Transit Database (FTA) + Transitland Atlas | 982 | 907 | 955 |
 | Mobility Database + National Transit Database (FTA) | 632 | 561 | 601 |
@@ -113,13 +113,13 @@ Feeds with a schedule, by catalog, and how many no other catalog lists.
 
 ### Duplication
 
-3,500 of 8,162 feeds join more than one catalog entry. Entries are joined when they share:
+3,500 of 8,159 feeds join more than one catalog entry. Entries are joined when they share:
 
 | Evidence | Feeds |
 |---|---:|
-| cleanedHash | 2,885 |
+| cleanedHash | 2,888 |
 | reference | 1,382 |
-| sha256 | 2,908 |
+| sha256 | 2,911 |
 | url | 2,579 |
 <!-- stats:end -->
 
