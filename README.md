@@ -42,38 +42,49 @@ here or in
 Rendered from `data/` by the mirror on every update.
 
 <!-- stats:start -->
-From catalog run `8b63e6fb-152d-451a-bab1-163bd0027dae`, published 2026-12-06 12:30 UTC.
+From catalog run `fe6e69e3-0c59-4938-9093-c428a659e987`, published 2026-12-07 10:46 UTC.
 
 | | |
 |---|---:|
-| Catalog entries (one per listed URL) | 16,829 |
-| Feeds, after joining entries for the same feed | 8,159 |
-| Feeds with realtime | 2,110 |
+| Catalog entries (one per listed URL) | 16,973 |
+| Feeds, after joining entries for the same feed | 8,283 |
+| Feeds with realtime | 2,117 |
 | Countries | 102 |
 
 | Catalog | Entries |
 |---|---:|
 | Mobility Database | 6,804 |
-| Transitland Atlas | 4,851 |
-| Transitous | 3,921 |
+| Transitland Atlas | 4,965 |
+| Transitous | 3,951 |
 | National Transit Database (FTA) | 1,253 |
 
 | Feed state | Feeds |
 |---|---:|
-| up | 5,863 |
-| partial | 68 |
-| down | 1,753 |
-| unknown | 475 |
+| up | 5,905 |
+| partial | 17 |
+| down | 1,385 |
+| unknown | 976 |
 
 | Schedule download | Feeds |
 |---|---:|
-| ok | 5,051 |
-| not_zip | 143 |
+| ok | 5,058 |
+| not_zip | 142 |
 | missing_files | 26 |
-| http_error | 18 |
+| http_error | 17 |
 | parse_error | 10 |
 | timeout | 4 |
 | empty | 1 |
+
+### Every entry accounted for
+
+Entries each catalog lists, how many are published, and why the others are not.
+
+| Catalog | Listed | Kept | Excluded |
+|---|---:|---:|---|
+| Mobility Database | 6,804 | 6,804 | - |
+| Transitland Atlas | 6,252 | 4,965 | GBFS (not GTFS) 1,287 |
+| Transitous | 4,343 | 3,951 | GBFS (not GTFS) 229, names a feed no catalog lists 133, SIRI (not GTFS) 28, NeTEx (not GTFS) 1, SIRI JSON (not GTFS) 1 |
+| National Transit Database (FTA) | 1,528 | 1,253 | repeated 255, no URL 20 |
 
 ### Overlap between catalogs
 
@@ -81,19 +92,19 @@ Feeds with a schedule, by catalog, and how many no other catalog lists.
 
 | Catalog | Feeds | Only in this catalog |
 |---|---:|---:|
-| Mobility Database | 4,652 | 1,890 (41%) |
-| Transitland Atlas | 3,855 | 1,136 (29%) |
-| Transitous | 2,549 | 455 (18%) |
+| Mobility Database | 4,659 | 1,891 (41%) |
+| Transitland Atlas | 3,861 | 1,137 (29%) |
+| Transitous | 2,559 | 461 (18%) |
 | National Transit Database (FTA) | 1,197 | 161 (13%) |
 
 | Listed by | Feeds |
 |---|---:|
-| Mobility Database | 1,890 |
-| Mobility Database + Transitland Atlas + Transitous | 1,210 |
-| Transitland Atlas | 1,136 |
-| Mobility Database + Transitous | 494 |
-| Transitous | 455 |
-| Mobility Database + Transitland Atlas | 426 |
+| Mobility Database | 1,891 |
+| Mobility Database + Transitland Atlas + Transitous | 1,213 |
+| Transitland Atlas | 1,137 |
+| Mobility Database + Transitous | 495 |
+| Transitous | 461 |
+| Mobility Database + Transitland Atlas | 428 |
 | National Transit Database (FTA) + Transitland Atlas | 373 |
 | Mobility Database + National Transit Database (FTA) + Transitland Atlas | 320 |
 | Mobility Database + National Transit Database (FTA) + Transitland Atlas + Transitous | 258 |
@@ -104,22 +115,22 @@ Feeds with a schedule, by catalog, and how many no other catalog lists.
 
 | Pair | Feeds in both | Schedule URLs in both | Identical zips in both |
 |---|---:|---:|---:|
-| Mobility Database + Transitland Atlas | 2,214 | 1,410 | 2,122 |
-| Mobility Database + Transitous | 1,962 | 545 | 639 |
-| Transitland Atlas + Transitous | 1,600 | 286 | 433 |
+| Mobility Database + Transitland Atlas | 2,219 | 1,410 | 2,124 |
+| Mobility Database + Transitous | 1,966 | 545 | 640 |
+| Transitland Atlas + Transitous | 1,603 | 286 | 432 |
 | National Transit Database (FTA) + Transitland Atlas | 982 | 907 | 955 |
 | Mobility Database + National Transit Database (FTA) | 632 | 561 | 601 |
 | National Transit Database (FTA) + Transitous | 289 | 3 | 3 |
 
 ### Duplication
 
-3,500 of 8,159 feeds join more than one catalog entry. Entries are joined when they share:
+3,507 of 8,283 feeds join more than one catalog entry. Entries are joined when they share:
 
 | Evidence | Feeds |
 |---|---:|
-| cleanedHash | 2,888 |
-| reference | 1,382 |
-| sha256 | 2,911 |
+| cleanedHash | 2,893 |
+| reference | 1,387 |
+| sha256 | 2,915 |
 | url | 2,579 |
 <!-- stats:end -->
 
