@@ -1,0 +1,44 @@
+publiccodeYmlVersion: "0.4"
+
+name: GTFS.zone Feed List
+url: "https://github.com/gtfs-zone/gtfs-zone-feed-list"
+
+platforms:
+  - linux
+
+categories:
+  - data-collection
+
+developmentStatus: beta
+
+softwareType: "standalone/other"
+
+description:
+  en:
+    shortDescription: >
+      Every public GTFS and GTFS Realtime feed from the major feed catalogs, as plain JSON.
+    longDescription: >
+      A read-only mirror of the feed catalog that gtfs-zone-feed-catalog
+      publishes: every GTFS and GTFS Realtime entry with a URL in Transitland
+      Atlas, the Mobility Database, the National Transit Database and
+      Transitous, joined into one entry per feed by fixed rules, with each
+      file checked against its published sha256 and committed hourly.
+    features:
+      - Every feed of the major catalogs in one JSON index
+      - Entries for the same feed joined by fixed rules, members kept
+      - Files checked against a sha256 manifest before commit
+      - Hourly updates with stats in the README
+
+legal:
+  license: AGPL-3.0-or-later
+
+maintenance:
+  type: community
+  contacts:
+    - name: Max Katz-Christy
+      email: maxkatzchristy@gmail.com
+
+localisation:
+  localisationReady: false
+  availableLanguages:
+    - en
