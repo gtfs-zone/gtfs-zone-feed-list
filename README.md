@@ -158,6 +158,7 @@ the public CDN: nothing on the gtfs.zone side can write to this repository.
 | `data/feeds.json` | One entry per feed: name, place, URLs, state, schedule facts, `members` |
 | `data/sources.json` | Every catalog entry as the catalog lists it, with its check result |
 | `data/search.json` | A compact form of `feeds.json` for search boxes |
+| `data/places.json` | Every place (country to locality) a feed's stops are in, and each feed's places |
 | `data/summary.json` | The counts behind the stats above |
 | `data/snapshots/index.json` | Index of the daily status snapshots on data.gtfs.zone |
 
