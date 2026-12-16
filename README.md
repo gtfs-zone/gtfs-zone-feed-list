@@ -42,39 +42,38 @@ here or in
 Rendered from `data/` by the mirror on every update.
 
 <!-- stats:start -->
-From catalog run `ef7bc82b-54a6-4f34-b06d-4209ec1b68e7`, published 2026-12-15 10:55 UTC.
+From catalog run `42706083-57c6-40d6-a4e4-28486208361d`, published 2026-12-16 10:58 UTC.
 
 | | |
 |---|---:|
-| Catalog entries (one per listed URL) | 16,965 |
+| Catalog entries (one per listed URL) | 16,966 |
 | Feeds, after joining entries for the same feed | 8,289 |
 | Feeds with realtime | 2,120 |
 | Countries | 103 |
 
 | Catalog | Entries |
 |---|---:|
-| Mobility Database | 6,809 |
+| Mobility Database | 6,810 |
 | Transitland Atlas | 4,944 |
 | Transitous | 3,959 |
 | National Transit Database (FTA) | 1,253 |
 
 | Feed state | Feeds |
 |---|---:|
-| up | 5,895 |
-| partial | 18 |
-| down | 1,400 |
+| up | 5,913 |
+| partial | 17 |
+| down | 1,383 |
 | unknown | 976 |
 
 | Schedule download | Feeds |
 |---|---:|
-| ok | 5,061 |
-| not_zip | 150 |
+| ok | 5,065 |
+| not_zip | 147 |
 | missing_files | 26 |
 | http_error | 17 |
 | parse_error | 10 |
 | timeout | 3 |
 | empty | 1 |
-| error | 1 |
 
 ### Every entry accounted for
 
@@ -82,7 +81,7 @@ Entries each catalog lists, how many are published, and why the others are not.
 
 | Catalog | Listed | Kept | Excluded |
 |---|---:|---:|---|
-| Mobility Database | 6,809 | 6,809 | - |
+| Mobility Database | 6,810 | 6,810 | - |
 | Transitland Atlas | 6,233 | 4,944 | GBFS (not GTFS) 1,289 |
 | Transitous | 4,352 | 3,959 | GBFS (not GTFS) 230, names a feed no catalog lists 133, SIRI (not GTFS) 28, NeTEx (not GTFS) 1, SIRI JSON (not GTFS) 1 |
 | National Transit Database (FTA) | 1,528 | 1,253 | repeated 255, no URL 20 |
@@ -93,34 +92,34 @@ Feeds with a schedule, by catalog, and how many no other catalog lists.
 
 | Catalog | Feeds | Only in this catalog |
 |---|---:|---:|
-| Mobility Database | 4,660 | 1,897 (41%) |
-| Transitland Atlas | 3,833 | 1,130 (29%) |
+| Mobility Database | 4,659 | 1,895 (41%) |
+| Transitland Atlas | 3,833 | 1,132 (30%) |
 | Transitous | 2,564 | 466 (18%) |
 | National Transit Database (FTA) | 1,197 | 161 (13%) |
 
 | Listed by | Feeds |
 |---|---:|
-| Mobility Database | 1,897 |
-| Mobility Database + Transitland Atlas + Transitous | 1,196 |
-| Transitland Atlas | 1,130 |
-| Mobility Database + Transitous | 511 |
+| Mobility Database | 1,895 |
+| Mobility Database + Transitland Atlas + Transitous | 1,195 |
+| Transitland Atlas | 1,132 |
+| Mobility Database + Transitous | 513 |
 | Transitous | 466 |
 | Mobility Database + Transitland Atlas | 422 |
 | National Transit Database (FTA) + Transitland Atlas | 371 |
 | Mobility Database + National Transit Database (FTA) + Transitland Atlas | 323 |
 | Mobility Database + National Transit Database (FTA) + Transitland Atlas + Transitous | 258 |
 | National Transit Database (FTA) | 161 |
-| Transitland Atlas + Transitous | 102 |
+| Transitland Atlas + Transitous | 101 |
 | Mobility Database + National Transit Database (FTA) | 53 |
 | National Transit Database (FTA) + Transitland Atlas + Transitous | 31 |
 
 | Pair | Feeds in both | Schedule URLs in both | Identical zips in both |
 |---|---:|---:|---:|
-| Mobility Database + Transitland Atlas | 2,199 | 1,405 | 2,103 |
-| Mobility Database + Transitous | 1,965 | 545 | 639 |
-| Transitland Atlas + Transitous | 1,587 | 258 | 421 |
-| National Transit Database (FTA) + Transitland Atlas | 983 | 908 | 954 |
-| Mobility Database + National Transit Database (FTA) | 634 | 563 | 602 |
+| Mobility Database + Transitland Atlas | 2,198 | 1,407 | 2,104 |
+| Mobility Database + Transitous | 1,966 | 545 | 640 |
+| Transitland Atlas + Transitous | 1,585 | 258 | 420 |
+| National Transit Database (FTA) + Transitland Atlas | 983 | 908 | 958 |
+| Mobility Database + National Transit Database (FTA) | 634 | 564 | 604 |
 | National Transit Database (FTA) + Transitous | 289 | 3 | 3 |
 
 ### Duplication
@@ -129,10 +128,10 @@ Feeds with a schedule, by catalog, and how many no other catalog lists.
 
 | Evidence | Feeds |
 |---|---:|
-| cleanedHash | 2,882 |
+| cleanedHash | 2,887 |
 | reference | 1,388 |
-| sha256 | 2,899 |
-| url | 2,559 |
+| sha256 | 2,904 |
+| url | 2,560 |
 <!-- stats:end -->
 
 ## When and how it is updated
