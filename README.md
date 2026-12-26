@@ -42,7 +42,7 @@ here or in
 Rendered from `data/` by the mirror on every update.
 
 <!-- stats:start -->
-From catalog run `fe47c3af-d105-45f1-baa4-ea078f754309`, published 2026-12-26 11:20 UTC.
+From catalog run `c5294bbf-f306-43cf-be7f-b9102f6339ef`, published 2026-12-26 21:32 UTC.
 
 | | |
 |---|---:|
